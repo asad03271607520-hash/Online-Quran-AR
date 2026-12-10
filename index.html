@@ -1,1 +1,91 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073b36">
+<title>Online Quran AR | القرآن الكريم</title>
+<style>
+:root{--green:#073b36;--green2:#0d6658;--mint:#eaf6f2;--gold:#c99b45;--ink:#172b29;--muted:#6c7d79;--paper:#fbfdfc;--line:#dce9e4;--shadow:0 12px 35px #073b3610}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}.topbar{background:var(--green);color:#fff;padding:13px max(20px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}.brand-mark{width:42px;height:42px;border:1px solid #d8bd7d;border-radius:14px;display:grid;place-items:center;color:#e9d59d;font-size:23px}.brand small{display:block;font-size:11px;color:#c8d9d3;font-weight:500;letter-spacing:1.5px}.top-links{display:flex;gap:18px;align-items:center;font-size:14px}.top-links a{color:#e6f0ec;text-decoration:none}.hero{background:linear-gradient(120deg,#e6f5ef,#f8f6e9);border-bottom:1px solid var(--line)}.hero-inner{max-width:1180px;margin:auto;padding:48px 22px 40px;display:flex;align-items:center;justify-content:space-between;gap:25px}.eyebrow{color:var(--green2);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:10px 0;color:var(--green)}.hero p{color:#5b716b;max-width:570px;line-height:1.7;margin:0}.bismillah{font-family:serif;color:var(--green2);font-size:clamp(28px,4vw,42px);direction:rtl;white-space:nowrap}.wrap{max-width:1180px;margin:28px auto;padding:0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-2px}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}.stat strong{display:block;color:var(--green);font-size:22px}.stat span{font-size:12px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 16px}.section-head h2{margin:0;color:var(--green);font-size:24px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.search-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 20px}.search{flex:1;min-width:210px;position:relative}.search input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;outline:none}.search input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #0d665814}.select{border:1px solid var(--line);background:white;border-radius:12px;padding:0 12px;color:var(--ink)}.surah-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.surah-card{border:1px solid var(--line);background:#fff;border-radius:15px;padding:15px;display:flex;align-items:center;gap:13px;text-align:left;transition:.2s;box-shadow:0 4px 15px #073b3607}.surah-card:hover{transform:translateY(-2px);border-color:#a7c9bc;box-shadow:var(--shadow)}.number{width:39px;height:39px;flex:none;display:grid;place-items:center;background:var(--mint);color:var(--green);font-weight:800;transform:rotate(45deg);border-radius:10px}.number span{transform:rotate(-45deg)}.surah-info{min-width:0;flex:1}.surah-info strong{display:block;font-size:14px}.surah-info small{color:var(--muted);font-size:11px}.surah-ar{font-family:serif;font-size:22px;color:var(--green);direction:rtl}.reader{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);margin:28px 0}.reader.active{display:block}.reader-head{background:linear-gradient(120deg,var(--green),#0c6659);color:#fff;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.reader-head h2{margin:0;font-size:23px}.reader-head p{margin:5px 0 0;color:#d2e6df;font-size:12px}.reader-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px}.btn-light{background:#fff;color:var(--green)}.btn-gold{background:var(--gold);color:#1e2d25}.btn-outline{background:#f0f7f4;color:var(--green);border:1px solid var(--line)}.reader-tools{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center}.reader-tools label{font-size:12px;color:var(--muted)}.reader-tools select{padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff}.ayah-list{padding:6px 18px 18px}.ayah{padding:22px 5px;border-bottom:1px solid #edf2ef}.ayah:last-child{border:0}.ayah-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.ayah-no{background:var(--mint);color:var(--green);border-radius:30px;padding:5px 11px;font-size:12px;font-weight:800}.ayah-actions{display:flex;gap:7px}.ayah-actions a,.ayah-actions button{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:8px;padding:7px 9px;text-decoration:none;font-size:11px}.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:clamp(25px,4vw,35px);line-height:2.05;text-align:right;direction:rtl;color:#173d35;margin:0 0 13px}.translation{font-size:14px;line-height:1.9;color:#61736d;margin:0}.audio-player{width:100%;height:36px;margin-top:13px}.notice{padding:15px;border-radius:12px;background:#fff8e9;color:#755b24;font-size:13px;line-height:1.6;margin:15px 0}.loading,.empty{text-align:center;padding:35px;color:var(--muted)}footer{margin-top:55px;background:#062f2b;color:#dcebe5;padding:30px 20px;text-align:center;font-size:13px}footer strong{color:#f0d99f}footer p{margin:7px 0;color:#b7ccc4}.hidden{display:none!important}@media(max-width:850px){.surah-grid{grid-template-columns:repeat(2,1fr)}.hero-inner{align-items:flex-start;flex-direction:column}.bismillah{align-self:flex-end}.top-links{gap:10px}}@media(max-width:560px){.topbar{padding:12px 16px}.top-links a:not(:last-child){display:none}.wrap{padding:0 14px}.hero-inner{padding:34px 18px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:18px}.stat span{font-size:10px}.surah-grid{grid-template-columns:1fr}.reader-head{align-items:flex-start;flex-direction:column}.ayah-list{padding:4px 13px 12px}.section-head h2{font-size:21px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">۞</div><div>ONLINE QURAN AR<small>THE HOLY QURAN • القرآن الكريم</small></div></div>
+  <nav class="top-links"><a href="#home">Home</a><a href="#surahs">Surah List</a><a href="#reader">Read Quran</a></nav>
+</header>
+<section class="hero" id="home"><div class="hero-inner">
+  <div><div class="eyebrow">A peaceful place to read and listen</div><h1>Read. Listen. Understand.</h1><p>Explore the Holy Quran with Arabic text, recitation and translations. Choose any Surah and continue from where you left off.</p></div>
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+</div></section>
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><strong>114</strong><span>Surahs in the Holy Quran</span></div>
+    <div class="stat"><strong>30</strong><span>Juz / Paras</span></div>
+    <div class="stat"><strong>Audio + Translation</strong><span>Listen and understand</span></div>
+  </div>
+  <section id="surahs">
+    <div class="section-head"><div><h2>Surah Collection</h2><p>Select a Surah to start reading or listening.</p></div></div>
+    <div class="search-row"><div class="search"><input id="searchInput" type="search" placeholder="Search Surah by name or number..."></div>
+      <select class="select" id="sortSelect" aria-label="Sort surahs"><option value="asc">Default order</option><option value="desc">Reverse order</option></select>
+    </div>
+    <div id="surahGrid" class="surah-grid"><div class="loading">Loading all Surahs…</div></div>
+  </section>
+  <section class="reader" id="reader">
+    <div class="reader-head"><div><h2 id="readerTitle">Surah</h2><p id="readerMeta">Arabic • Translation • Audio</p></div><div class="reader-actions"><button class="btn btn-light" id="playAll">▶ Play Surah</button><button class="btn btn-gold" id="closeReader">Close</button></div></div>
+    <div class="reader-tools">
+      <label for="translationSelect">Translation:</label>
+      <select id="translationSelect"><option value="ur.jalandhry">Urdu</option><option value="en.sahih">English</option></select>
+      <label for="reciterSelect">Reciter:</label>
+      <select id="reciterSelect"><option value="ar.alafasy">Mishary Alafasy</option><option value="ar.abdurrahmaansudais">Abdur-Rahman As-Sudais</option><option value="ar.husary">Mahmoud Khalil Al-Husary</option></select>
+    </div>
+    <div id="ayahList" class="ayah-list"><div class="loading">Select a Surah to begin.</div></div>
+  </section>
+  <div class="notice">Audio and Quran text are loaded from the AlQuran Cloud public API. An internet connection is required. Please verify recitation and translation with a trusted Quran teacher or printed Mushaf.</div>
+</main>
+<footer><strong>ONLINE QURAN AR</strong><p>القرآن الكريم • Read with reflection and respect</p><p>Made for learning and remembrance.</p></footer>
+<script>
+const API='https://api.alquran.cloud/v1';
+let allSurahs=[], currentSurah=null, currentAyahs=[], currentIndex=0, activeAudio=null;
+const grid=document.getElementById('surahGrid'), search=document.getElementById('searchInput');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function api(path){const r=await fetch(API+path);if(!r.ok)throw new Error('Network response was not successful');const j=await r.json();if(j.code!==200)throw new Error(j.status||'Could not load Quran data');return j.data;}
+function renderSurahs(){
+ const q=search.value.trim().toLowerCase();let list=allSurahs.filter(s=>s.name.toLowerCase().includes(q)||s.englishName.toLowerCase().includes(q)||String(s.number)===q);
+ if(document.getElementById('sortSelect').value==='desc')list.reverse();
+ grid.innerHTML=list.length?list.map(s=>`<button class="surah-card" data-surah="${s.number}"><span class="number"><span>${s.number}</span></span><span class="surah-info"><strong>${esc(s.englishName)}</strong><small>${esc(s.englishNameTranslation)} • ${s.numberOfAyahs} Ayahs</small></span><span class="surah-ar">${esc(s.name)}</span></button>`).join(''):'<div class="empty">No Surah found. Try another search.</div>';
+ grid.querySelectorAll('[data-surah]').forEach(b=>b.addEventListener('click',()=>openSurah(Number(b.dataset.surah))));
+}
+async function loadSurahs(){try{allSurahs=await api('/surah');renderSurahs();const last=localStorage.getItem('onlineQuranAR_lastSurah');if(last&&allSurahs.some(s=>s.number===Number(last))){const s=allSurahs.find(x=>x.number===Number(last));document.querySelector('.section-head p').textContent=`Last read: ${s.englishName}. Select it to continue.`;}}catch(e){grid.innerHTML='<div class="empty">Could not load Surahs. Please check your internet connection and refresh.</div>';}}
+async function openSurah(num){
+ const s=allSurahs.find(x=>x.number===num);if(!s)return;currentSurah=s;localStorage.setItem('onlineQuranAR_lastSurah',num);
+ document.getElementById('reader').classList.add('active');document.getElementById('reader').scrollIntoView({behavior:'smooth',block:'start'});
+ document.getElementById('readerTitle').textContent=`${s.englishName} — ${s.name}`;
+ document.getElementById('readerMeta').textContent=`Surah ${s.number} • ${s.revelationType} • ${s.numberOfAyahs} Ayahs`;
+ document.getElementById('ayahList').innerHTML='<div class="loading">Loading verses and translation…</div>';
+ try{await loadAyahs();}catch(e){document.getElementById('ayahList').innerHTML='<div class="empty">Unable to load this Surah. Please try again.</div>';}
+}
+async function loadAyahs(){
+ if(!currentSurah)return;const num=currentSurah.number,trans=document.getElementById('translationSelect').value,rec=document.getElementById('reciterSelect').value;
+ const [arabic,translation,audio]=await Promise.all([api(`/surah/${num}`),api(`/surah/${num}/${trans}`),api(`/surah/${num}/${rec}`)]);
+ currentAyahs=arabic.ayahs.map((a,i)=>({number:a.numberInSurah,text:a.text,translation:translation.ayahs[i]?.text||'',audio:audio.ayahs[i]?.audio||''}));
+ renderAyahs();
+}
+function renderAyahs(){
+ const box=document.getElementById('ayahList');
+ box.innerHTML=currentAyahs.map((a,i)=>`<article class="ayah"><div class="ayah-top"><span class="ayah-no">Ayah ${a.number}</span><div class="ayah-actions"><button data-play="${i}">▶ Play</button><a href="${esc(a.audio)}" download="Online-Quran-AR-Surah-${currentSurah.number}-Ayah-${a.number}.mp3" target="_blank" rel="noopener">↓ Download</a></div></div><p class="arabic">${esc(a.text)}</p><p class="translation">${esc(a.translation)}</p><audio class="audio-player" controls preload="none" src="${esc(a.audio)}"></audio></article>`).join('');
+ box.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',()=>playFrom(Number(b.dataset.play))));
+ box.querySelectorAll('audio').forEach((el,i)=>el.addEventListener('ended',()=>{if(i+1<currentAyahs.length){const next=box.querySelectorAll('audio')[i+1];next.play().catch(()=>{});next.scrollIntoView({behavior:'smooth',block:'center'});}}));
+}
+function playFrom(i){const audios=document.querySelectorAll('#ayahList audio');if(!audios[i])return;audios.forEach((a,j)=>{if(j!==i){a.pause();a.currentTime=0;}});audios[i].play().catch(()=>alert('Audio could not start. Please check your internet connection.'));audios[i].scrollIntoView({behavior:'smooth',block:'center'});currentIndex=i;}
+document.getElementById('playAll').addEventListener('click',()=>playFrom(0));
+document.getElementById('closeReader').addEventListener('click',()=>{document.getElementById('reader').classList.remove('active');document.getElementById('surahs').scrollIntoView({behavior:'smooth'});});
+document.getElementById('translationSelect').addEventListener('change',async()=>{try{await loadAyahs();}catch(e){alert('Translation could not be loaded. Please try again.');}});
+document.getElementById('reciterSelect').addEventListener('change',async()=>{try{await loadAyahs();}catch(e){alert('Recitation could not be loaded. Please try again.');}});
+search.addEventListener('input',renderSurahs);document.getElementById('sortSelect').addEventListener('change',renderSurahs);
+loadSurahs();
+</script>
+</body>
+</html>
