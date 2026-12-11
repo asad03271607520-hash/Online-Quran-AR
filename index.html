@@ -1,93 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#073b36">
-<title>Online Quran AR | القرآن الكريم</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08734f">
+<meta name="description" content="گھر بیٹھے قرآنِ پاک پڑھنے، سننے، ترجمہ، روزانہ دعاؤں، تسبیح اور اسماء الحسنیٰ کی سہولت۔ Online Quran AR">
+<title>Online Quran AR | گھر بیٹھے قرآن پڑھیں</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--green:#073b36;--green2:#0d6658;--mint:#eaf6f2;--gold:#c99b45;--ink:#172b29;--muted:#6c7d79;--paper:#fbfdfc;--line:#dce9e4;--shadow:0 12px 35px #073b3610}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-button,input,select{font:inherit}button{cursor:pointer}.topbar{background:var(--green);color:#fff;padding:13px max(20px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}.brand-mark{width:42px;height:42px;border:1px solid #d8bd7d;border-radius:14px;display:grid;place-items:center;color:#e9d59d;font-size:23px}.brand small{display:block;font-size:11px;color:#c8d9d3;font-weight:500;letter-spacing:1.5px}.top-links{display:flex;gap:18px;align-items:center;font-size:14px}.top-links a{color:#e6f0ec;text-decoration:none}.hero{background:linear-gradient(120deg,#e6f5ef,#f8f6e9);border-bottom:1px solid var(--line)}.hero-inner{max-width:1180px;margin:auto;padding:48px 22px 40px;display:flex;align-items:center;justify-content:space-between;gap:25px}.eyebrow{color:var(--green2);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:10px 0;color:var(--green)}.hero p{color:#5b716b;max-width:570px;line-height:1.7;margin:0}.bismillah{font-family:serif;color:var(--green2);font-size:clamp(28px,4vw,42px);direction:rtl;white-space:nowrap}.wrap{max-width:1180px;margin:28px auto;padding:0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-2px}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}.stat strong{display:block;color:var(--green);font-size:22px}.stat span{font-size:12px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 16px}.section-head h2{margin:0;color:var(--green);font-size:24px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.search-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 20px}.search{flex:1;min-width:210px;position:relative}.search input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff;outline:none}.search input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #0d665814}.select{border:1px solid var(--line);background:white;border-radius:12px;padding:0 12px;color:var(--ink)}.surah-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.surah-card{border:1px solid var(--line);background:#fff;border-radius:15px;padding:15px;display:flex;align-items:center;gap:13px;text-align:left;transition:.2s;box-shadow:0 4px 15px #073b3607}.surah-card:hover{transform:translateY(-2px);border-color:#a7c9bc;box-shadow:var(--shadow)}.number{width:39px;height:39px;flex:none;display:grid;place-items:center;background:var(--mint);color:var(--green);font-weight:800;transform:rotate(45deg);border-radius:10px}.number span{transform:rotate(-45deg)}.surah-info{min-width:0;flex:1}.surah-info strong{display:block;font-size:14px}.surah-info small{color:var(--muted);font-size:11px}.surah-ar{font-family:serif;font-size:22px;color:var(--green);direction:rtl}.reader{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);margin:28px 0}.reader.active{display:block}.reader-head{background:linear-gradient(120deg,var(--green),#0c6659);color:#fff;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.reader-head h2{margin:0;font-size:23px}.reader-head p{margin:5px 0 0;color:#d2e6df;font-size:12px}.reader-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px}.btn-light{background:#fff;color:var(--green)}.btn-gold{background:var(--gold);color:#1e2d25}.btn-outline{background:#f0f7f4;color:var(--green);border:1px solid var(--line)}.reader-tools{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center}.reader-tools label{font-size:12px;color:var(--muted)}.reader-tools select{padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff}.ayah-list{padding:6px 18px 18px}.ayah{padding:22px 5px;border-bottom:1px solid #edf2ef}.ayah:last-child{border:0}.ayah-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.ayah-no{background:var(--mint);color:var(--green);border-radius:30px;padding:5px 11px;font-size:12px;font-weight:800}.ayah-actions{display:flex;gap:7px}.ayah-actions a,.ayah-actions button{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:8px;padding:7px 9px;text-decoration:none;font-size:11px}.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:clamp(25px,4vw,35px);line-height:2.05;text-align:right;direction:rtl;color:#173d35;margin:0 0 13px}.translation{font-size:14px;line-height:1.9;color:#61736d;margin:0}.audio-player{width:100%;height:36px;margin-top:13px}.notice{padding:15px;border-radius:12px;background:#fff8e9;color:#755b24;font-size:13px;line-height:1.6;margin:15px 0}.loading,.empty{text-align:center;padding:35px;color:var(--muted)}footer{margin-top:55px;background:#062f2b;color:#dcebe5;padding:30px 20px;text-align:center;font-size:13px}footer strong{color:#f0d99f}footer p{margin:7px 0;color:#b7ccc4}.hidden{display:none!important}@media(max-width:850px){.surah-grid{grid-template-columns:repeat(2,1fr)}.hero-inner{align-items:flex-start;flex-direction:column}.bismillah{align-self:flex-end}.top-links{gap:10px}}@media(max-width:560px){.topbar{padding:12px 16px}.top-links a:not(:last-child){display:none}.wrap{padding:0 14px}.hero-inner{padding:34px 18px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:18px}.stat span{font-size:10px}.surah-grid{grid-template-columns:1fr}.reader-head{align-items:flex-start;flex-direction:column}.ayah-list{padding:4px 13px 12px}.section-head h2{font-size:21px}}
+:root{--green:#08734f;--deep:#064b37;--mint:#eaf6ef;--gold:#c9a85d;--bg:#f7faf7;--paper:#fff;--ink:#19372c;--muted:#718078;--line:#e2ece5;--shadow:0 14px 38px rgba(8,75,52,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans",Arial,sans-serif;line-height:1.8;transition:.25s}
+body.dark{--bg:#101c17;--paper:#192a22;--ink:#eef7f0;--muted:#b2c3b8;--line:#2b4035;--mint:#20392c;--shadow:0 14px 38px rgba(0,0,0,.2)}
+button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1160px;margin:auto;padding:0 20px}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;box-shadow:0 4px 18px #1231}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:11px;color:var(--green);font-weight:800;font-size:1.2rem}.logo{width:45px;height:45px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:25px}
+.navtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn,.navbtn{border:1px solid var(--line);border-radius:12px;padding:9px 14px;background:var(--paper);color:var(--ink)}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn.gold{background:var(--gold);color:#203326;border-color:var(--gold)}
+.hero{margin:25px auto 22px;border-radius:28px;overflow:hidden;background:linear-gradient(125deg,#064a35,#08734f 62%,#15936b);color:white;position:relative;box-shadow:var(--shadow)}
+.hero:before{content:"۞";position:absolute;left:3%;top:-90px;font-size:330px;color:#ffffff0c}.hero-inner{position:relative;padding:52px 6%;max-width:850px}
+.kicker{color:#ead7a7;font-weight:700}.hero h1{font-family:"Noto Naskh Arabic",serif;font-size:clamp(2rem,5vw,3.3rem);line-height:1.55;margin:8px 0}.hero p{font-family:"Noto Nastaliq Urdu",serif;font-size:1.15rem;color:#e9f5ed;margin:0 0 22px;line-height:2.2}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.hero .btn{border:0}.hero .btn.light{background:white;color:var(--deep)}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 14px}.navlinks a{color:var(--green);text-decoration:none;background:var(--mint);padding:7px 13px;border-radius:30px;font-size:.9rem;font-weight:700}
+.introgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 30px}.introcard{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center;box-shadow:var(--shadow)}.introcard b{display:block;color:var(--green)}.introcard span{font-size:27px}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:23px;margin:20px 0;box-shadow:var(--shadow);scroll-margin-top:110px}.secthead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}h2{color:var(--green);margin:0;font-size:1.55rem}.sub{color:var(--muted);font-size:.9rem}.controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center}select,input{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:11px;padding:10px 12px;max-width:100%}.search{min-width:min(280px,100%)}
+.notice{background:var(--mint);border:1px solid var(--line);color:var(--muted);padding:11px 14px;border-radius:12px;font-size:.9rem}
+.surahgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.surahitem{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;padding:12px;text-align:right;display:flex;align-items:center;gap:10px}.surahitem:hover,.surahitem.selected{border-color:var(--green);background:var(--mint)}.num{width:34px;height:34px;display:grid;place-items:center;background:var(--mint);color:var(--green);border-radius:10px;font-weight:800;flex-shrink:0}.surahname{flex:1}.surahname strong{display:block}.surahname small{color:var(--muted)}
+.arabic{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:2rem;line-height:2.15;text-align:right}.ayah{padding:18px 4px;border-bottom:1px solid var(--line)}.ayah:last-child{border:0}.ayahbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.ayahno{color:var(--green);background:var(--mint);padding:3px 11px;border-radius:20px;font-size:.82rem}.translation{color:var(--muted);font-family:"Noto Nastaliq Urdu",serif;font-size:1.03rem;line-height:2.2;margin:8px 0}.audio{width:100%;margin-top:8px;height:38px}.ayahbuttons{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.ayahbuttons button{font-size:.82rem;padding:6px 10px}
+.namegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.namecard{background:var(--mint);border:1px solid var(--line);border-radius:15px;text-align:center;padding:15px 9px}.namecard .arabic{text-align:center;font-size:1.8rem;color:var(--green)}.namecard b{display:block;color:var(--green)}.namecard small{color:var(--muted)}
+.duagrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.duacard{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--bg)}.duacard h3{margin:0;color:var(--green);font-size:1rem}.duacard .arabic{text-align:center;margin:12px 0}
+.tasbeeh{text-align:center;padding:18px}.count{font-size:4rem;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums}.tap{width:150px;height:150px;border-radius:50%;border:9px solid var(--mint);background:var(--green);color:white;font-weight:800;font-size:1.25rem;box-shadow:0 10px 25px #075b3a30}.rowcenter{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:17px}
+.bookitem{padding:14px 0;border-bottom:1px solid var(--line)}.empty{text-align:center;color:var(--muted);background:var(--bg);border-radius:13px;padding:20px}
+footer{margin-top:35px;background:var(--deep);color:#e7f3eb;text-align:center;padding:28px 15px}footer p{margin:4px}
+.hidden{display:none!important}
+@media(max-width:850px){.introgrid{grid-template-columns:repeat(2,1fr)}.surahgrid{grid-template-columns:repeat(2,1fr)}.namegrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.wrap{padding:0 12px}.nav{padding:9px 0;align-items:flex-start}.brand{font-size:1rem}.logo{width:38px;height:38px}.hero-inner{padding:34px 20px}.section{padding:16px}.surahgrid{grid-template-columns:1fr}.namegrid{grid-template-columns:repeat(2,1fr)}.duagrid{grid-template-columns:1fr}.arabic{font-size:1.7rem}.navlinks{gap:6px}.navlinks a{font-size:.8rem;padding:6px 10px}}
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand"><div class="brand-mark">۞</div><div>ONLINE QURAN AR<small>THE HOLY QURAN • القرآن الكريم</small></div></div>
-  <nav class="top-links"><a href="#home">Home</a><a href="#surahs">Surah List</a><a href="#reader">Read Quran</a><a href="99-names.html">
-    اللہ تعالیٰ کے 99 نام
-</a></nav>
-</header>
-<section class="hero" id="home"><div class="hero-inner">
-  <div><div class="eyebrow">A peaceful place to read and listen</div><h1>Read. Listen. Understand.</h1><p>Explore the Holy Quran with Arabic text, recitation and translations. Choose any Surah and continue from where you left off.</p></div>
-  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-</div></section>
+<header><div class="wrap">
+ <div class="nav">
+  <div class="brand"><span class="logo">☪</span><span>Online Quran AR</span></div>
+  <div class="navtools"><button class="navbtn" id="langBtn">English</button><button class="navbtn" id="themeBtn" aria-label="Dark mode">🌙</button></div>
+ </div>
+ <nav class="navlinks">
+  <a href="#surahs" data-ur="قرآن پاک" data-en="Quran">قرآن پاک</a><a href="#duas" data-ur="روزانہ دعائیں" data-en="Daily Duas">روزانہ دعائیں</a><a href="#tasbeeh" data-ur="سمارٹ تسبیح" data-en="Smart Tasbeeh">سمارٹ تسبیح</a><a href="#names" data-ur="اللہ کے 99 نام" data-en="99 Names of Allah">اللہ کے 99 نام</a>
+ </nav>
+</div></header>
+
 <main class="wrap">
-  <div class="stats">
-    <div class="stat"><strong>114</strong><span>Surahs in the Holy Quran</span></div>
-    <div class="stat"><strong>30</strong><span>Juz / Paras</span></div>
-    <div class="stat"><strong>Audio + Translation</strong><span>Listen and understand</span></div>
-  </div>
-  <section id="surahs">
-    <div class="section-head"><div><h2>Surah Collection</h2><p>Select a Surah to start reading or listening.</p></div></div>
-    <div class="search-row"><div class="search"><input id="searchInput" type="search" placeholder="Search Surah by name or number..."></div>
-      <select class="select" id="sortSelect" aria-label="Sort surahs"><option value="asc">Default order</option><option value="desc">Reverse order</option></select>
-    </div>
-    <div id="surahGrid" class="surah-grid"><div class="loading">Loading all Surahs…</div></div>
-  </section>
-  <section class="reader" id="reader">
-    <div class="reader-head"><div><h2 id="readerTitle">Surah</h2><p id="readerMeta">Arabic • Translation • Audio</p></div><div class="reader-actions"><button class="btn btn-light" id="playAll">▶ Play Surah</button><button class="btn btn-gold" id="closeReader">Close</button></div></div>
-    <div class="reader-tools">
-      <label for="translationSelect">Translation:</label>
-      <select id="translationSelect"><option value="ur.jalandhry">Urdu</option><option value="en.sahih">English</option></select>
-      <label for="reciterSelect">Reciter:</label>
-      <select id="reciterSelect"><option value="ar.alafasy">Mishary Alafasy</option><option value="ar.abdurrahmaansudais">Abdur-Rahman As-Sudais</option><option value="ar.husary">Mahmoud Khalil Al-Husary</option></select>
-    </div>
-    <div id="ayahList" class="ayah-list"><div class="loading">Select a Surah to begin.</div></div>
-  </section>
-  <div class="notice">Audio and Quran text are loaded from the AlQuran Cloud public API. An internet connection is required. Please verify recitation and translation with a trusted Quran teacher or printed Mushaf.</div>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="kicker" data-ur="بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ" data-en="IN THE NAME OF ALLAH, THE MOST MERCIFUL">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <h1 data-ur="گھر بیٹھے قرآن پڑھنے کی سہولت" data-en="Read the Holy Quran from the comfort of your home">گھر بیٹھے قرآن پڑھنے کی سہولت</h1>
+  <p data-ur="تلاوت، روزانہ تسبیح، مسنون دعائیں اور اللہ تعالیٰ کے 99 خوبصورت نام — یہ سب سہولتیں یہاں موجود ہیں۔ قرآن پڑھیں، سنیں اور سمجھیں۔" data-en="Listen to Quran recitation, use the daily tasbeeh, read duas and explore the 99 beautiful names of Allah — all in one place. Read, listen and understand.">تلاوت، روزانہ تسبیح، مسنون دعائیں اور اللہ تعالیٰ کے 99 خوبصورت نام — یہ سب سہولتیں یہاں موجود ہیں۔ قرآن پڑھیں، سنیں اور سمجھیں۔</p>
+  <div class="hero-actions"><a class="btn light" href="#surahs" data-ur="قرآن پڑھیں" data-en="Read Quran">قرآن پڑھیں</a><a class="btn gold" href="#duas" data-ur="دعائیں دیکھیں" data-en="Explore Duas">دعائیں دیکھیں</a></div>
+ </div>
+</section>
+
+<div class="introgrid">
+ <div class="introcard"><span>📖</span><b data-ur="114 سورتیں" data-en="114 Surahs">114 سورتیں</b><small data-ur="قرآن پاک" data-en="Holy Quran">قرآن پاک</small></div>
+ <div class="introcard"><span>🎧</span><b data-ur="آڈیو تلاوت" data-en="Audio Recitation">آڈیو تلاوت</b><small data-ur="سننے اور ڈاؤن لوڈ کی سہولت" data-en="Listen and download">سننے اور ڈاؤن لوڈ کی سہولت</small></div>
+ <div class="introcard"><span>📿</span><b data-ur="سمارٹ تسبیح" data-en="Smart Tasbeeh">سمارٹ تسبیح</b><small data-ur="گنتی محفوظ کریں" data-en="Save your count">گنتی محفوظ کریں</small></div>
+ <div class="introcard"><span>🤲</span><b data-ur="دعائیں اور اسماء" data-en="Duas & Names">دعائیں اور اسماء</b><small data-ur="روزمرہ اسلامی سہولتیں" data-en="Daily Islamic essentials">روزمرہ اسلامی سہولتیں</small></div>
+</div>
+
+<section class="section" id="surahs">
+ <div class="secthead"><div><h2 data-ur="قرآنِ پاک — تمام 114 سورتیں" data-en="The Holy Quran — All 114 Surahs">قرآنِ پاک — تمام 114 سورتیں</h2><div class="sub" data-ur="سورت منتخب کریں، عربی متن پڑھیں، ترجمہ دیکھیں اور تلاوت سنیں۔" data-en="Choose a surah to read Arabic, view translation and listen to recitation.">سورت منتخب کریں، عربی متن پڑھیں، ترجمہ دیکھیں اور تلاوت سنیں۔</div></div></div>
+ <div class="controls" style="margin-bottom:14px"><input id="surahSearch" class="search" type="search" placeholder="سورت تلاش کریں..." aria-label="Search surahs"><select id="translation"><option value="ur.jalandhry">اردو ترجمہ</option><option value="en.sahih">English Translation</option></select></div>
+ <div id="surahGrid" class="surahgrid"></div>
+</section>
+
+<section class="section hidden" id="reader">
+ <div class="secthead"><div><h2 id="readerTitle">سورۃ الفاتحہ</h2><div class="sub" id="readerSub"></div></div><div class="controls"><a class="btn primary" id="downloadSurah" href="#" download data-ur="⬇ سورۃ آڈیو ڈاؤن لوڈ" data-en="⬇ Download Surah Audio">⬇ سورۃ آڈیو ڈاؤن لوڈ</a><button class="btn" id="closeReader" data-ur="بند کریں" data-en="Close">بند کریں</button></div></div>
+ <div class="notice" id="readerStatus">آیات لوڈ ہو رہی ہیں...</div><div id="ayahs"></div>
+</section>
+
+<section class="section" id="tasbeeh">
+ <div class="secthead"><div><h2 data-ur="سمارٹ ڈیجیٹل تسبیح" data-en="Smart Digital Tasbeeh">سمارٹ ڈیجیٹل تسبیح</h2><div class="sub" data-ur="اپنا ذکر منتخب کریں اور گنتی شروع کریں۔" data-en="Choose a dhikr and start counting.">اپنا ذکر منتخب کریں اور گنتی شروع کریں۔</div></div></div>
+ <div class="tasbeeh"><select id="dhikr"><option>سُبْحَانَ اللّٰهِ</option><option>اَلْحَمْدُ لِلّٰهِ</option><option>اللّٰهُ أَكْبَرُ</option><option>أَسْتَغْفِرُ اللّٰهَ</option><option>لَا إِلٰهَ إِلَّا اللّٰهُ</option></select><div class="count" id="count">0</div><button class="tap" id="tap">تسبیح</button><div class="rowcenter"><button class="btn" id="reset">دوبارہ شروع</button><button class="btn" id="target">ہدف: 33</button></div><p class="sub" id="goalText">آپ کا ہدف 33 ہے۔</p></div>
+</section>
+
+<section class="section" id="duas">
+ <div class="secthead"><div><h2 data-ur="روزانہ کی دعائیں" data-en="Daily Duas">روزانہ کی دعائیں</h2><div class="sub" data-ur="روزمرہ زندگی کی چند معروف دعائیں۔" data-en="A selection of commonly recited daily duas.">روزمرہ زندگی کی چند معروف دعائیں۔</div></div></div>
+ <div class="duagrid" id="duaGrid"></div>
+</section>
+
+<section class="section" id="names">
+ <div class="secthead"><div><h2 data-ur="اللہ تعالیٰ کے 99 خوبصورت نام" data-en="99 Beautiful Names of Allah">اللہ تعالیٰ کے 99 خوبصورت نام</h2><div class="sub" data-ur="اسماء الحسنیٰ اور مختصر اردو و انگریزی معنی۔" data-en="Asma ul Husna with brief Urdu and English meanings.">اسماء الحسنیٰ اور مختصر اردو و انگریزی معنی۔</div></div><input id="nameSearch" class="search" type="search" placeholder="نام تلاش کریں..."></div>
+ <div id="namesGrid" class="namegrid"></div>
+</section>
+
+<section class="section" id="bookmarks">
+ <div class="secthead"><div><h2 data-ur="محفوظ آیات" data-en="Bookmarked Ayahs">محفوظ آیات</h2><div class="sub" data-ur="آپ کی محفوظ آیات اسی ڈیوائس پر رہیں گی۔" data-en="Your saved ayahs stay on this device.">آپ کی محفوظ آیات اسی ڈیوائس پر رہیں گی۔</div></div></div><div id="bookmarkList" class="empty">ابھی کوئی آیت محفوظ نہیں۔</div>
+</section>
+<p class="notice" data-ur="اہم: قرآن کا متن، ترجمہ اور تلاوت انٹرنیٹ سے لوڈ ہوتے ہیں۔ ڈاؤن لوڈ آڈیو AlQuran Cloud کے سرور سے حاصل ہوتی ہے۔ ترجمہ سمجھنے کے لیے مستند تفسیر اور اہلِ علم سے رجوع کریں۔" data-en="Note: Quran text, translation and recitation are loaded online. Audio downloads are provided by AlQuran Cloud. Consult reliable tafsir and qualified scholars for interpretation.">اہم: قرآن کا متن، ترجمہ اور تلاوت انٹرنیٹ سے لوڈ ہوتے ہیں۔ ڈاؤن لوڈ آڈیو AlQuran Cloud کے سرور سے حاصل ہوتی ہے۔ ترجمہ سمجھنے کے لیے مستند تفسیر اور اہلِ علم سے رجوع کریں۔</p>
 </main>
-<footer><strong>ONLINE QURAN AR</strong><p>القرآن الكريم • Read with reflection and respect</p><p>Made for learning and remembrance.</p></footer>
+<footer><b>☪ Online Quran AR</b><p data-ur="اللہ ہمیں قرآنِ پاک پڑھنے، سمجھنے اور اس پر عمل کرنے کی توفیق عطا فرمائے۔ آمین" data-en="May Allah help us read, understand and live by the Holy Quran. Ameen.">اللہ ہمیں قرآنِ پاک پڑھنے، سمجھنے اور اس پر عمل کرنے کی توفیق عطا فرمائے۔ آمین</p><small>© <span id="year"></span> Online Quran AR</small></footer>
+
 <script>
-const API='https://api.alquran.cloud/v1';
-let allSurahs=[], currentSurah=null, currentAyahs=[], currentIndex=0, activeAudio=null;
-const grid=document.getElementById('surahGrid'), search=document.getElementById('searchInput');
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-async function api(path){const r=await fetch(API+path);if(!r.ok)throw new Error('Network response was not successful');const j=await r.json();if(j.code!==200)throw new Error(j.status||'Could not load Quran data');return j.data;}
-function renderSurahs(){
- const q=search.value.trim().toLowerCase();let list=allSurahs.filter(s=>s.name.toLowerCase().includes(q)||s.englishName.toLowerCase().includes(q)||String(s.number)===q);
- if(document.getElementById('sortSelect').value==='desc')list.reverse();
- grid.innerHTML=list.length?list.map(s=>`<button class="surah-card" data-surah="${s.number}"><span class="number"><span>${s.number}</span></span><span class="surah-info"><strong>${esc(s.englishName)}</strong><small>${esc(s.englishNameTranslation)} • ${s.numberOfAyahs} Ayahs</small></span><span class="surah-ar">${esc(s.name)}</span></button>`).join(''):'<div class="empty">No Surah found. Try another search.</div>';
- grid.querySelectorAll('[data-surah]').forEach(b=>b.addEventListener('click',()=>openSurah(Number(b.dataset.surah))));
-}
-async function loadSurahs(){try{allSurahs=await api('/surah');renderSurahs();const last=localStorage.getItem('onlineQuranAR_lastSurah');if(last&&allSurahs.some(s=>s.number===Number(last))){const s=allSurahs.find(x=>x.number===Number(last));document.querySelector('.section-head p').textContent=`Last read: ${s.englishName}. Select it to continue.`;}}catch(e){grid.innerHTML='<div class="empty">Could not load Surahs. Please check your internet connection and refresh.</div>';}}
-async function openSurah(num){
- const s=allSurahs.find(x=>x.number===num);if(!s)return;currentSurah=s;localStorage.setItem('onlineQuranAR_lastSurah',num);
- document.getElementById('reader').classList.add('active');document.getElementById('reader').scrollIntoView({behavior:'smooth',block:'start'});
- document.getElementById('readerTitle').textContent=`${s.englishName} — ${s.name}`;
- document.getElementById('readerMeta').textContent=`Surah ${s.number} • ${s.revelationType} • ${s.numberOfAyahs} Ayahs`;
- document.getElementById('ayahList').innerHTML='<div class="loading">Loading verses and translation…</div>';
- try{await loadAyahs();}catch(e){document.getElementById('ayahList').innerHTML='<div class="empty">Unable to load this Surah. Please try again.</div>';}
-}
-async function loadAyahs(){
- if(!currentSurah)return;const num=currentSurah.number,trans=document.getElementById('translationSelect').value,rec=document.getElementById('reciterSelect').value;
- const [arabic,translation,audio]=await Promise.all([api(`/surah/${num}`),api(`/surah/${num}/${trans}`),api(`/surah/${num}/${rec}`)]);
- currentAyahs=arabic.ayahs.map((a,i)=>({number:a.numberInSurah,text:a.text,translation:translation.ayahs[i]?.text||'',audio:audio.ayahs[i]?.audio||''}));
- renderAyahs();
-}
-function renderAyahs(){
- const box=document.getElementById('ayahList');
- box.innerHTML=currentAyahs.map((a,i)=>`<article class="ayah"><div class="ayah-top"><span class="ayah-no">Ayah ${a.number}</span><div class="ayah-actions"><button data-play="${i}">▶ Play</button><a href="${esc(a.audio)}" download="Online-Quran-AR-Surah-${currentSurah.number}-Ayah-${a.number}.mp3" target="_blank" rel="noopener">↓ Download</a></div></div><p class="arabic">${esc(a.text)}</p><p class="translation">${esc(a.translation)}</p><audio class="audio-player" controls preload="none" src="${esc(a.audio)}"></audio></article>`).join('');
- box.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',()=>playFrom(Number(b.dataset.play))));
- box.querySelectorAll('audio').forEach((el,i)=>el.addEventListener('ended',()=>{if(i+1<currentAyahs.length){const next=box.querySelectorAll('audio')[i+1];next.play().catch(()=>{});next.scrollIntoView({behavior:'smooth',block:'center'});}}));
-}
-function playFrom(i){const audios=document.querySelectorAll('#ayahList audio');if(!audios[i])return;audios.forEach((a,j)=>{if(j!==i){a.pause();a.currentTime=0;}});audios[i].play().catch(()=>alert('Audio could not start. Please check your internet connection.'));audios[i].scrollIntoView({behavior:'smooth',block:'center'});currentIndex=i;}
-document.getElementById('playAll').addEventListener('click',()=>playFrom(0));
-document.getElementById('closeReader').addEventListener('click',()=>{document.getElementById('reader').classList.remove('active');document.getElementById('surahs').scrollIntoView({behavior:'smooth'});});
-document.getElementById('translationSelect').addEventListener('change',async()=>{try{await loadAyahs();}catch(e){alert('Translation could not be loaded. Please try again.');}});
-document.getElementById('reciterSelect').addEventListener('change',async()=>{try{await loadAyahs();}catch(e){alert('Recitation could not be loaded. Please try again.');}});
-search.addEventListener('input',renderSurahs);document.getElementById('sortSelect').addEventListener('change',renderSurahs);
-loadSurahs();
+(()=>{
+const $=id=>document.getElementById(id);
+let lang=localStorage.getItem('oq-lang')||'ur',count=Number(localStorage.getItem('oq-count')||0),goal=33,current=[],bookmarks=JSON.parse(localStorage.getItem('oq-saved')||'[]');
+const names=[
+['الرَّحْمَٰنُ','نہایت مہربان','The Most Merciful'],['الرَّحِيمُ','بہت رحم فرمانے والا','The Most Compassionate'],['الْمَلِكُ','حقیقی بادشاہ','The King'],['الْقُدُّوسُ','نہایت پاک','The Most Holy'],['السَّلَامُ','سلامتی دینے والا','The Source of Peace'],['الْمُؤْمِنُ','امن دینے والا','The Giver of Faith'],['الْمُهَيْمِنُ','نگہبان','The Guardian'],['الْعَزِيزُ','غالب','The Almighty'],['الْجَبَّارُ','زبردست','The Compeller'],['الْمُتَكَبِّرُ','بڑائی والا','The Supreme'],['الْخَالِقُ','پیدا کرنے والا','The Creator'],['الْبَارِئُ','وجود میں لانے والا','The Evolver'],['الْمُصَوِّرُ','صورت بنانے والا','The Fashioner'],['الْغَفَّارُ','بہت بخشنے والا','The Constant Forgiver'],['الْقَهَّارُ','سب پر غالب','The Subduer'],['الْوَهَّابُ','بہت عطا کرنے والا','The Bestower'],['الرَّزَّاقُ','رزق دینے والا','The Provider'],['الْفَتَّاحُ','کھولنے والا','The Opener'],['الْعَلِيمُ','سب کچھ جاننے والا','The All-Knowing'],['الْقَابِضُ','روکنے والا','The Withholder'],['الْبَاسِطُ','کشادگی دینے والا','The Expander'],['الْخَافِضُ','پست کرنے والا','The Abaser'],['الرَّافِعُ','بلند کرنے والا','The Exalter'],['الْمُعِزُّ','عزت دینے والا','The Honorer'],['الْمُذِلُّ','ذلت دینے والا','The Humiliator'],['السَّمِيعُ','سب سننے والا','The All-Hearing'],['الْبَصِيرُ','سب دیکھنے والا','The All-Seeing'],['الْحَكَمُ','فیصلہ کرنے والا','The Judge'],['الْعَدْلُ','انصاف کرنے والا','The Just'],['اللَّطِيفُ','باریک بین، مہربان','The Subtle'],['الْخَبِيرُ','باخبر','The All-Aware'],['الْحَلِيمُ','بردبار','The Forbearing'],['الْعَظِيمُ','عظمت والا','The Magnificent'],['الْغَفُورُ','بخشنے والا','The Forgiving'],['الشَّكُورُ','قدر دان','The Appreciative'],['الْعَلِيُّ','بلند مرتبہ','The Most High'],['الْكَبِيرُ','بہت بڑا','The Most Great'],['الْحَفِيظُ','حفاظت کرنے والا','The Preserver'],['الْمُقِيتُ','قوت دینے والا','The Sustainer'],['الْحَسِيبُ','حساب لینے والا','The Reckoner'],['الْجَلِيلُ','جلال والا','The Majestic'],['الْكَرِيمُ','کرم کرنے والا','The Generous'],['الرَّقِيبُ','نگہبان','The Watchful'],['الْمُجِيبُ','دعا قبول کرنے والا','The Responsive'],['الْوَاسِعُ','وسعت والا','The All-Encompassing'],['الْحَكِيمُ','حکمت والا','The All-Wise'],['الْوَدُودُ','محبت کرنے والا','The Most Loving'],['الْمَجِيدُ','بزرگی والا','The Glorious'],['الْبَاعِثُ','اٹھانے والا','The Resurrector'],['الشَّهِيدُ','گواہ','The Witness'],['الْحَقُّ','حق','The Truth'],['الْوَكِيلُ','کارساز','The Trustee'],['الْقَوِيُّ','قوت والا','The Strong'],['الْمَتِينُ','مضبوط','The Firm'],['الْوَلِيُّ','دوست و مددگار','The Protecting Friend'],['الْحَمِيدُ','تعریف کے لائق','The Praiseworthy'],['الْمُحْصِي','شمار کرنے والا','The Counter'],['الْمُبْدِئُ','پہلی بار پیدا کرنے والا','The Originator'],['الْمُعِيدُ','دوبارہ پیدا کرنے والا','The Restorer'],['الْمُحْيِي','زندگی دینے والا','The Giver of Life'],['الْمُمِيتُ','موت دینے والا','The Bringer of Death'],['الْحَيُّ','ہمیشہ زندہ','The Ever-Living'],['الْقَيُّومُ','سب کو قائم رکھنے والا','The Self-Subsisting'],['الْوَاجِدُ','پانے والا','The Finder'],['الْمَاجِدُ','بزرگی والا','The Noble'],['الْوَاحِدُ','ایک','The One'],['الصَّمَدُ','بے نیاز','The Eternal Refuge'],['الْقَادِرُ','قدرت والا','The All-Powerful'],['الْمُقْتَدِرُ','کامل قدرت والا','The Omnipotent'],['الْمُقَدِّمُ','آگے کرنے والا','The Expediter'],['الْمُؤَخِّرُ','پیچھے کرنے والا','The Delayer'],['الْأَوَّلُ','سب سے پہلا','The First'],['الْآخِرُ','سب سے آخری','The Last'],['الظَّاهِرُ','ظاہر','The Manifest'],['الْبَاطِنُ','پوشیدہ','The Hidden'],['الْوَالِي','حاکم','The Governor'],['الْمُتَعَالِي','بلند و برتر','The Most Exalted'],['الْبَرُّ','نیکی کرنے والا','The Source of Goodness'],['التَّوَّابُ','توبہ قبول کرنے والا','The Accepter of Repentance'],['الْمُنْتَقِمُ','بدلہ لینے والا','The Avenger'],['الْعَفُوُّ','معاف کرنے والا','The Pardoner'],['الرَّؤُوفُ','نہایت شفقت کرنے والا','The Most Kind'],['مَالِكُ الْمُلْكِ','بادشاہی کا مالک','Owner of Sovereignty'],['ذُو الْجَلَالِ وَالْإِكْرَامِ','جلال اور بزرگی والا','Lord of Majesty and Honor'],['الْمُقْسِطُ','انصاف کرنے والا','The Equitable'],['الْجَامِعُ','جمع کرنے والا','The Gatherer'],['الْغَنِيُّ','بے نیاز','The Self-Sufficient'],['الْمُغْنِي','غنی کرنے والا','The Enricher'],['الْمَانِعُ','روکنے والا','The Preventer'],['الضَّارُّ','ضرر پر قادر','The Distresser'],['النَّافِعُ','نفع دینے والا','The Benefactor'],['النُّورُ','نور','The Light'],['الْهَادِي','ہدایت دینے والا','The Guide'],['الْبَدِيعُ','بے مثال پیدا کرنے والا','The Incomparable'],['الْبَاقِي','ہمیشہ باقی','The Everlasting'],['الْوَارِثُ','وارث','The Inheritor'],['الرَّشِيدُ','راہ دکھانے والا','The Guide to the Right Path'],['الصَّبُورُ','بہت صبر والا','The Patient']];
+const duas=[
+['کھانے سے پہلے','بِسْمِ اللّٰهِ','اللہ کے نام سے۔','In the name of Allah.'],
+['علم میں اضافے کی دعا','رَبِّ زِدْنِي عِلْمًا','اے میرے رب! میرے علم میں اضافہ فرما۔','My Lord, increase me in knowledge.'],
+['دنیا و آخرت کی بھلائی','رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ','اے ہمارے رب! ہمیں دنیا اور آخرت میں بھلائی عطا فرما اور آگ کے عذاب سے بچا۔','Our Lord, grant us good in this world and the Hereafter, and protect us from the punishment of the Fire.'],
+['گھر سے نکلتے وقت','بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ','اللہ کے نام سے، میں نے اللہ پر بھروسا کیا، نیکی کی توفیق اور برائی سے بچنے کی طاقت اللہ ہی سے ہے۔','In the name of Allah; I place my trust in Allah.'],
+['استغفار','أَسْتَغْفِرُ اللّٰهَ وَأَتُوبُ إِلَيْهِ','میں اللہ سے بخشش مانگتا ہوں اور اسی کی طرف توبہ کرتا ہوں۔','I seek Allah’s forgiveness and repent to Him.']
+];
+const surahNames=['الفاتحہ','البقرہ','آل عمران','النساء','المائدہ','الانعام','الاعراف','الانفال','التوبہ','یونس','ہود','یوسف','الرعد','ابراہیم','الحجر','النحل','الإسراء','الکہف','مریم','طٰہٰ','الانبیاء','الحج','المؤمنون','النور','الفرقان','الشعراء','النمل','القصص','العنکبوت','الروم','لقمان','السجدہ','الاحزاب','سبأ','فاطر','یس','الصافات','ص','الزمر','غافر','فصلت','الشوریٰ','الزخرف','الدخان','الجاثیہ','الاحقاف','محمد','الفتح','الحجرات','ق','الذاریات','الطور','النجم','القمر','الرحمن','الواقعہ','الحدید','المجادلہ','الحشر','الممتحنہ','الصف','الجمعہ','المنافقون','التغابن','الطلاق','التحریم','الملک','القلم','الحاقہ','المعارج','نوح','الجن','المزمل','المدثر','القیامہ','الانسان','المرسلات','النبأ','النازعات','عبس','التکویر','الانفطار','المطففین','الانشقاق','البروج','الطارق','الاعلیٰ','الغاشیہ','الفجر','البلد','الشمس','اللیل','الضحیٰ','الشرح','التین','العلق','القدر','البینہ','الزلزال','العادیات','القارعہ','التکاثر','العصر','الہمزہ','الفیل','قریش','الماعون','الکوثر','الکافرون','النصر','المسد','الاخلاص','الفلق','الناس'];
+function renderSurahs(filter=''){const box=$('surahGrid');box.innerHTML='';surahNames.forEach((n,i)=>{const en=`Surah ${i+1}`;if(filter&&!n.includes(filter)&&!en.toLowerCase().includes(filter.toLowerCase())&&!String(i+1).includes(filter))return;const b=document.createElement('button');b.className='surahitem';b.innerHTML=`<span class="num">${i+1}</span><span class="surahname"><strong>${n}</strong><small>${en}</small></span><span>❯</span>`;b.addEventListener('click',()=>loadSurah(i+1));box.append(b);});}
+async function loadSurah(n){$('reader').classList.remove('hidden');$('reader').scrollIntoView({behavior:'smooth'});$('readerTitle').textContent=`سورۃ ${surahNames[n-1]}`;$('readerStatus').textContent='آیات لوڈ ہو رہی ہیں...';$('ayahs').innerHTML='';$('downloadSurah').href=`https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${n}.mp3`;try{const edition=$('translation').value;const r=await fetch(`https://api.alquran.cloud/v1/surah/${n}/editions/quran-uthmani,${edition},ar.alafasy`);if(!r.ok)throw Error();const j=await r.json();if(j.code!==200)throw Error();const ar=j.data[0],tr=j.data[1],aud=j.data[2];current=ar.ayahs.map((a,i)=>({surah:n,surahName:surahNames[n-1],number:a.numberInSurah,arabic:a.text,translation:tr.ayahs[i]?.text||'',audio:aud.ayahs[i]?.audio||''}));$('readerSub').textContent=`${ar.englishName} · ${ar.numberOfAyahs} آیات`;$('readerStatus').textContent='تلاوت: مشاری العفاسی · ترجمہ: منتخب زبان';renderAyahs();}catch(e){$('readerStatus').textContent='آیات لوڈ نہیں ہو سکیں۔ انٹرنیٹ چیک کریں اور دوبارہ کوشش کریں۔';}}
+function renderAyahs(){const box=$('ayahs');box.innerHTML='';current.forEach(a=>{const item=document.createElement('article');item.className='ayah';const bar=document.createElement('div');bar.className='ayahbar';const no=document.createElement('span');no.className='ayahno';no.textContent=`آیت ${a.number}`;const actions=document.createElement('div');actions.className='ayahbuttons';const save=document.createElement('button');save.className='btn';save.textContent=bookmarks.some(x=>x.surah===a.surah&&x.number===a.number)?'★ محفوظ':'☆ محفوظ کریں';save.onclick=()=>toggleSave(a);actions.append(save);bar.append(no,actions);const arab=document.createElement('div');arab.className='arabic';arab.textContent=a.arabic;const trans=document.createElement('p');trans.className='translation';trans.textContent=a.translation;const audio=document.createElement('audio');audio.className='audio';audio.controls=true;audio.preload='none';audio.src=a.audio;const dl=document.createElement('a');dl.className='sub';dl.href=a.audio;dl.download=`Surah-${a.surah}-Ayah-${a.number}.mp3`;dl.textContent='⬇ آڈیو آیت ڈاؤن لوڈ';item.append(bar,arab,trans,audio,dl);box.append(item);});}
+function toggleSave(a){const i=bookmarks.findIndex(x=>x.surah===a.surah&&x.number===a.number);if(i>=0)bookmarks.splice(i,1);else bookmarks.push(a);localStorage.setItem('oq-saved',JSON.stringify(bookmarks));renderAyahs();renderBookmarks();}
+function renderBookmarks(){const box=$('bookmarkList');box.innerHTML='';if(!bookmarks.length){box.className='empty';box.textContent=lang==='ur'?'ابھی کوئی آیت محفوظ نہیں۔':'No saved ayahs yet.';return;}box.className='';bookmarks.forEach(a=>{const d=document.createElement('div');d.className='bookitem';const t=document.createElement('b');t.textContent=`${a.surahName} · آیت ${a.number}`;const ar=document.createElement('div');ar.className='arabic';ar.textContent=a.arabic;const tr=document.createElement('p');tr.className='translation';tr.textContent=a.translation;const rm=document.createElement('button');rm.className='btn';rm.textContent='حذف کریں';rm.onclick=()=>toggleSave(a);d.append(t,ar,tr,rm);box.append(d);});}
+function renderDuas(){const box=$('duaGrid');duas.forEach(d=>{const c=document.createElement('article');c.className='duacard';const h=document.createElement('h3');h.textContent=d[0];const ar=document.createElement('div');ar.className='arabic';ar.style.textAlign='center';ar.textContent=d[1];const ur=document.createElement('p');ur.className='translation';ur.textContent=d[2];const en=document.createElement('small');en.className='sub';en.textContent=d[3];c.append(h,ar,ur,en);box.append(c);});}
+function renderNames(q=''){const box=$('namesGrid');box.innerHTML='';names.forEach((n,i)=>{if(q&&!n.join(' ').toLowerCase().includes(q.toLowerCase()))return;const c=document.createElement('div');c.className='namecard';const num=document.createElement('small');num.textContent=i+1;const ar=document.createElement('div');ar.className='arabic';ar.textContent=n[0];const ur=document.createElement('b');ur.textContent=n[1];const en=document.createElement('small');en.textContent=n[2];c.append(num,ar,ur,en);box.append(c);});}
+$('surahSearch').addEventListener('input',e=>renderSurahs(e.target.value.trim()));$('translation').addEventListener('change',()=>{const visible=!$('reader').classList.contains('hidden');if(visible){const n=current[0]?.surah;if(n)loadSurah(n);}});
+$('closeReader').onclick=()=>$('reader').classList.add('hidden');
+$('tap').onclick=()=>{count++;updateCount();};$('reset').onclick=()=>{count=0;updateCount();};$('target').onclick=()=>{goal=goal===33?100:33;$('target').textContent=`ہدف: ${goal}`;updateCount();};$('dhikr').onchange=()=>{};
+function updateCount(){$('count').textContent=count;localStorage.setItem('oq-count',count);$('goalText').textContent=count>=goal?'ماشاءاللہ! آپ نے ہدف مکمل کر لیا۔':`آپ کا ہدف ${goal} ہے۔`;}
+$('nameSearch').addEventListener('input',e=>renderNames(e.target.value.trim()));
+$('themeBtn').onclick=()=>{document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');localStorage.setItem('oq-dark',d?'1':'0');$('themeBtn').textContent=d?'☀️':'🌙';};
+if(localStorage.getItem('oq-dark')==='1'){document.body.classList.add('dark');$('themeBtn').textContent='☀️';}
+$('langBtn').onclick=()=>{lang=lang==='ur'?'en':'ur';document.documentElement.lang=lang;document.body.dir=lang==='ur'?'rtl':'ltr';document.querySelectorAll('[data-ur][data-en]').forEach(el=>el.textContent=el.dataset[lang]);$('langBtn').textContent=lang==='ur'?'English':'اردو';};
+$('year').textContent=new Date().getFullYear();renderSurahs();renderDuas();renderNames();renderBookmarks();updateCount();
+})();
 </script>
 </body>
 </html>
